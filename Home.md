@@ -13,7 +13,7 @@ Compatible computer (see Kinect for Azure SDK requirements)
 
 
 
-## Code: 
+## Code Description: 
 Creates a virtual room shared between two separate rooms. 
 
 Uses Bodytracking SDK to identify human interaction between two rooms. 
