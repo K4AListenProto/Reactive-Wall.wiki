@@ -1,8 +1,7 @@
-# Two Rooms
-Two Rooms is a proof of concept prototype using the Kinect for Azure created by Anna Henson and Lena Wolfe. 
+# Reactive Wall
+Reactive Wall is a proof of concept prototype using the Kinect for Azure created by Anna Henson and Lena Wolfe. 
 
 Project scope: Develop a creative solution using K4A and Azure Cognitive Services
-
 
 
 ## **Requirements:** 
